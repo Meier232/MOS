@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Minimal OS</title>
+<meta name="description" content="A minimalist phone OS that runs in the browser: lock screen, widgets, app store, browser, photos, camera, clock and music.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Minimal OS">
+<meta name="theme-color" content="#1a1d21">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="os">
+  <section id="lock" class="screen" aria-label="Lock screen">
+    <div class="t" data-t></div><div class="d" data-d></div>
+    <div class="h"><div class="bar"></div>Swipe up or tap to unlock</div>
+  </section>
+  <section id="home" class="screen"></section>
+  <section id="view" class="screen" aria-live="polite"></section>
+  <div id="toast" role="status"></div>
+</div>
+<input id="cam" type="file" accept="image/*" capture="environment" hidden>
+<input id="aud" type="file" accept="audio/*" multiple hidden>
+<script src="app.js"></script>
+</body>
+</html>
